@@ -2,6 +2,60 @@
   "news": [
     {
       "r": "kr",
+      "d": "2026-12-04",
+      "c": "기술",
+      "t": "차세대발사체 심장 '80t급 재사용 메탄엔진' 설계 점검",
+      "s": "연합뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwaUQzc1hrTHI0WjdPVnRhdktTbVhFWmVXOWJ6ZmxwanYtbTlOcEJkX1JnSnU4UTV0cjJ0TlZ4ZHdwVUN1SDhvcDIyN1Z1aWRQZXBFcV85c29BVUHSAWBBVV95cUxPejZUR1NlX3NQdUNZbFR4QnJZODRNUTFyMXQ1UUhSQXh1d0JrSU5GTXpjYzk0LVVSR01fRUZSekc1clRvQ19XYXUydVEyWGV1Q0QyM3hxSlFpQ3d5RGdLanM?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-04",
+      "c": "기술",
+      "t": "'누리호 성능 3배 이상' 차세대발사체 '80톤급 재사용 메탄 엔진' 예비설계 점검",
+      "s": "DongA Science",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBma2FjbU9kZEpoaDVtTWtwTGRtVzE0RWd6SmRrVmM1ZzItNzIxU3JoMFBXSkpnY3BpVGViRll4c0I1bWtIaWdiSjU0TW5DNHpQT21sMw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-04",
+      "c": "시장",
+      "t": "제주 '스페이스 액셀러레이터 피칭데이' 성황...우주기업 유치 시동",
+      "s": "헤드라인제주",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NZnRuamVZR3BFNy1aTE42dXFiTERoM05JQ0txd0FDWDFIckgwczVjcnFxU0ZPdDhpaTQzc2dDQkRCOWRCUnJvbTVZOWJ1VzdYbndsVndBNVZYTV9FVVl6V25BQ3B5cFFCa0VQd0w1Mk9rYkk?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-04",
+      "c": "정책",
+      "t": "보도자료",
+      "s": "우주항공청 누리집",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV0VEZ3JLWWNyMk5wSUdWTDZNRi1MbUw0Y0JObERmWTFncXgxRVFtV1JGaFpDYWVCdm5ZcXpfT3VPdTgtQU1lVWVpMzRBU0hjVFZYa3VYRDE4clhUYnFvdkJIVXJFMElRZXlucE1QeldlTHRKZFBxbEs3bVBJMnVvaG94LWduME9GUWt4U0xqWlBlenN5cUUxcjVkZm5uYWVsaDZOYU1GOGg5NUhZbHFyS0pndlZtRlhXaXRGbXdTQjd2bW5QbHplc0dyaExVd2dPeHNNaFB1RVZHdw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-04",
+      "c": "시장",
+      "t": "제주도, 우주 새싹기업 유치 시동",
+      "s": "제주도민일보",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xRUdESjZLenYwZnotV2dOc0kzM3l5SWRoNEZYY2lvcG5kOUV4ZmdqZFB5RFZPQ0FNdDljcG1TLXFuNVFGQ2Z3VENoLWNNU3pTYkdhbTcxUDFtS3paRy16dTU4c0x3X1h2Z1drUHl6RQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-04",
+      "c": "시장",
+      "t": "박동식 사천시장 \"우주항공선 국가철도망에 반영…산업 물류 혁신\"",
+      "s": "뉴스핌",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TaXFxWkhuamdHOVl6UWZvSlhtaEt6MHBmc0hWOWdPRXpyeEk4QWtWM2JnQ3NrSDR0T1B0NFJRVFhMc3AzemJLWHIxQ1RoY0s2Z2tOZWNyUm9UQkph?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
       "d": "2026-12-03",
       "c": "시장",
       "t": "한화에어로스페이스, 우주항공국방 상장기업 2026년 12월 브랜드평판 1위",
@@ -34,6 +88,24 @@
       "t": "반도체부트캠프사업단, 항공우주산업 전문가 초청 취업특강",
       "s": "경남대학교 대표",
       "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uY0RTM0tjSFRKb2RidndRUDlZQVl6MG1KUHppTk5FNWNOcUlYdWdRMGM1YUtCclRaTmE5bUJ1eUlrYXI1RzdBOTliVjFSRVVvc1lSZGEtSXVwWnRmS1RZWkt1SFBCZWd6UkszUGVCaw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-03",
+      "c": "시장",
+      "t": "특징주, 덕산하이메탈-우주항공산업(누리호/인공위성 등) 테마 상승세에 6.05% ↑",
+      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBidjYwUzhyOTFSUE02OTZDaVpoUENyOFUzNlVDc29GV0RBelhBenpHaG5vSDNoLVRDN2FYUlBYVHVjOC1raF90ckFBMl94NTRvUWc?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-03",
+      "c": "시장",
+      "t": "특징주, 현대로템-우주항공산업(누리호/인공위성 등) 테마 상승세에 5.86% ↑",
+      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90VDMtTVo4dDZPejdjWHM0Y3U2cWxQNUNnNU5lc0JuSURjZVc3d05xaHlJY1kxcklvR3lHYV9EUE9SOWVoSGZMUEVuMDFuSndVZ2c?oc=5",
       "x": ""
     },
     {
@@ -70,6 +142,24 @@
       "t": "Russia Stops Sharing Military Satellite Launch Data for the First Time in 60 Years",
       "s": "ExtremeTech",
       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWZZMTZzZzBoZWxPbHN1bzJpU0NNMXV0blV1MUhpNVZHR3dfd3FfUTFDOWtVRGdveHhhQXR5eG1lMy11YnVHRU1vb2xfYmg1STFSOGs4SFlEZ2c4MDJibmpzT2xiaEtkV0lWOUNyWjFDN3V0aGEwNlBFRmZxN200dmw2c2pHM0dkMmw1MEZqazd4RkJySVBJQnRuWVhZMExLQkl3U21Id0J4QQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-03",
+      "c": "경쟁",
+      "t": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
+      "s": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUXBuNlZvRkhKOENuY3o2LVdMNEp3VHkzUFVIV2Y2MnRhVmRfWkhuWFpMSGkxcUtUQUhvMnZvMjFvWlNwNFlTVjQtVWFQT1djZ01DNmRvWVM3TE1BdzFyZjNqbEhoRUp5bmtZczAwRk1PWU1YMVZQMmlPSFRoSk05TEVjSUt4Nl93bTA1VmttOElJTThaSjFMMk5ySGNCR2Y2bW1xanQ4UGFINWxEaUVJUk9HTDRMYk9NZ2dZb2wxVHpMcEw0azRpSzJRY3R3dGR1QkE?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-03",
+      "c": "경쟁",
+      "t": "SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Challenger Upside",
+      "s": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnduN0JMTlUzQjM0dzhKLVNCc2VhT0JZQWptZ2lyZ2dMQTBVdHRQV0JVTVdnZlg1ZTVGb3ZvbVNXNFd4aXpwUUIyZ1ZNRDViYzJOR3FIQkN1VTIwdVkwcWZLSkJxT3REY3ZmdmZaamU0OU9YT3JES0FXV3dqU0JMOUpjcE1lSTRjU2hfVmlLYWJxaC11RUZjMVNJUWd0eDVWdlN6bmpHY1BWSlpmcU5YQnhzVkNUcmd6QTJhdHl0LVNEdUROTmlwUk8xSndfTUtrQWlXb28zZkxuRTUtZXNObWFiajRKZlcxX1NrRw?oc=5",
       "x": ""
     },
     {
@@ -142,6 +232,15 @@
       "t": "[빅데이터로본다] 우주항공국방 상장기업 2026년 12월 브랜드평판... 1위 한화에어로스페이스, 2위 한화시스템, 3위 한국항공우주",
       "s": "일간투데이",
       "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05RXM3MTNtc0U5R0xFTUx2Um5TR0tBT1hzVmJzUXZ3c2pHYWQtS3JnZUFQa3g4UkF1bUV1WUpUVGlld0lVZU14MW9jRXRwUlI4ajUzN0t1ZGJTWUoxVHNURGI4dUVaQXpBTWE4?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-02",
+      "c": "시장",
+      "t": "한화에어로스페이스, 우주항공·방산 브랜드평판 1위…한화시스템·한국항공우주 추격",
+      "s": "핀포인트뉴스",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZFV0eVVFUmtWeHVsaGwxUlpSaU85c0hoeEJxUWpUNnVIOFNpNktMTWdFMDhteWhGclV4X2JnMHRZc1kxaW05Nng2R2p1R25Va00wcW52andDOGJpR3liMVpkMVhuOThQandiSHA3anFVSXkxMDFV0gF3QVVfeXFMTktkVXR5VUVSa1Z4dWxobDFSWlJpTzlzSGh4QnFRalQ2dUg4U2k2S0xNZ0UwOG15aEZyVXhfYmcwdFlzWTFpbTk2eDZHanVHblVrTTBxbnZqd0M4YmlHeWIxWmQxWG45OFBqd2JIcDdqcVVJeTEwMVU?oc=5",
       "x": ""
     },
     {
@@ -730,87 +829,6 @@
       "x": ""
     },
     {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "우주청·한화에어로, 누리호 6차 발사 이송 사전점검 완료",
-      "s": "더팩트",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQ3VubzNTSlpiUk45RW5lUGZnclBvMW9laTlUVXpCcTE1bTFjMzNROTBPM0xfZHUwOVVfaUZjUjBMWVk0eU0tdVVqT3ZNVHI0R1VVdVduMDdrd9IBVEFVX3lxTE1HYmdaa1RTOVhONm9naE94MGo1Rk10WllWSDJfa1pLR3N1YmtEdXVpQTc0N3kzS0ttNjllRkpwOHJ4TXpHYmxGemVhSmZxQ05fYkJ3ZQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "한화에어로스페이스, 누리호 6차 발사 대비 육·해상 이송 점검 완료",
-      "s": "팝콘뉴스",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NalMzLXRUa001RWZHZEhUaUZsYmw1eVVrR2E2VzNhVnB5ZEtxLWFEWUNFU2N2SFNZcXJaWTFRdzNkOFFpRnZMT1BGWFpRLThEUXViSXVQZVU3WkdYODRuSzdWaVYzN3A0c19iRWpsMNIBckFVX3lxTE1XQUJxYkFqRnBWZ3lEY2FIckc3M3NQbUlZdzh6eUVNSUJPZDhuTGY4dWFGcUIwZEw5aXBQUTJuVGkyYVp0am15X3pSMlhWZGFvWGFkalMtdVlrbUdVWml1M1dVS3FWX1REOElSV1JTemtwQQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "누리호, 6차 발사부터 해상 이송…운송 사전점검 완료",
-      "s": "연합뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjU0pDaGU5WjlKeW12V2p6NGVTdkxjbVhxTXR0NDZHSjFVNUhlWjdOanQzMDZmaGdYN2NDa3pDdEtUdDZqTS1LTmMxNDJKeTdwVmRod19nOEhWRG_SAWBBVV95cUxOTFYxcGZDNTItaF9qOG15czN2QzhzczljWDJsZ3BkNEFRTHdhV2dBSHpla3pidmpPWlJQb0lRWEFaSF9vQjVCaUdKYkZkS0tVa3puVXczNENIbjhRZVM2d2U?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "특징주, 알멕-우주항공산업(누리호/인공위성 등) 테마 상승세에 3.05% ↑",
-      "s": "매일경제 마켓",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41QVdsOHpMakszZ2tLcXJIVk1ZeGxXU1lDT2p1M0RuZ1ZMNDJLLUwzOHZ0MUtMOFlzdEp4T3hrN1F1WHV0MHpucDlBQ0p1bTAwN1E?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "누리호 6차부터 바뀌는 조립·운송 방식… 육·해상 이송 점검 완료",
-      "s": "Chosunbiz",
-      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQy1LNVNDSVF0NEFzeWtUSDc1eXU5MHNDV2xLeUpINEZ5QmFLeFdnUG1XOUt4bnliR2U4UHpnQ0l3czVYWGJxTzItQ3R2VkU2NlFnVThTTThlZTZTd1B0Z0JMRVdWb1VyVWN2cnV5azhwdFhfZ1hXak00RGdZYzRKcFdsZ08wWkN4YlVsR9IBoAFBVV95cUxQVVJrOWdCZjdKTmNFT2NXWEFKeGJXNl84RUE5WWc0OTNCY1lyVHhxdjIwQmdRSl9GblJ4Q01ub3NKdHN4T04zRlZrWUFMYThMX0RtcnlKVzE2Q29WNWg0TW5VZk1Id1IwR0c5Y0p2Z1RFNGg1bkxsZUhfWGRFVDJhbHoyNzVtQ0N5eUY1RGxmTF95NjR6RG1lWkhqckVNRjJx?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "우주청, ‘누리호 6차 발사’ 대비 이송 절차 점검",
-      "s": "KBS 뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUHM0YnY2UDhtZGhKSHlfRldSb1hWVGUtMnRpUS11VWdHZzZSOHpMU3hqSEZVT3RUbE80ejVfQ3o2MWtWcVBIRmJZTTdyQnRsU3YyUVBmcllybUk?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "시장",
-      "t": "누리호 6차 발사 준비…단 모사체 육상·해상 이송 점검",
-      "s": "연합뉴스TV",
-      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kZ0ZzaDlwbnYtalg1RFc5OTBiVGpGZF9vejBwNlhINVZQcHA3X2JVaVB2VEMyd2tWVU12YUEtRnAyOHV5cHJxX0hMQVhneTRiWFVZbUtCNWwwQ3h0N0h2cFFpaWxrU2s?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "정책",
-      "t": "우주항공청·항우연, 누리호 1·2·3단 모사체 육상·해상 이송 사전 점검 완료",
-      "s": "livesnews.com",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZEJSTWs0aVhfMGRjN3FTOGw5ZFp4cEYxdzdMRDZDTFd0MlFURHpJWFc2RTBpanA4a2VWWl9DWC1TOU5JUnhjVG5FWXc1MERsR0ZPbzdPNTFwQUFTM0VjcHJB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-26",
-      "c": "정책",
-      "t": "한화에어로, 우주항공청 등과 누리호 이송 위한 사전점검 완료",
-      "s": "시사캐스트",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zbU01WFhxREE2VDRtMWxXTndBVUFlTV92LUNudnFJZ2N5UjhjbWtqVG1Wdmw1TEpleXE1eUtzRzAwOWFmU0FxdlJNNkJ0QWk2NWhqOGhDc1NoT1FNaGVWUFVFVlo0NXJY?oc=5",
-      "x": ""
-    },
-    {
       "r": "gl",
       "d": "2026-11-26",
       "c": "경쟁",
@@ -1061,25 +1079,7 @@
       "s": "The Motley Fool",
       "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFhQRFNvdy11U3VkUmFxZkhYSUFxU0w5elJaZ1F3NUpMOFFuN0dZOGFDSFptcGdaQUcxYWRJSDZoUmh6SW14TWx5a2c0RFVqSTVfaUo3MXVEdE5kSDRHTU54RGhaaDllYnJJUERVbElQWE5EbDBzUTluT0twWXFRanFEbngyN3dQUnN3djBaZWhqWDlCbktNamE3b2NQSXR0?oc=5",
       "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-11-23",
-      "c": "시장",
-      "t": "Russia could launch nuclear-capable satellite within weeks, Western intelligence warns: report",
-      "s": "Fox News",
-      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc3lCeVFFbFhlZ0MzUjBhTG1pVlZZbWdSWU50NTg2UmE4YnRqaTNEV2FUa2EtdEhWVUdPdWtRRC0wb3l3Q1ZXcWZ6YnZXQXBxTElSWFIxeWtPaVRnU2JBNFdXRmkzMTl1bW51bW5QWEhHUk5WSzVHd1RnQjh4cm9SazV5b2ZXWjVoQmprUGtMVnljNV9mbDkxVHhkTERLTGlNeG54NVNDeGlTQTN4M3pqNUNkeDdWLVMtTllOaTR1RdIBxAFBVV95cUxOSXNtNnBTYnpxVmRFMjlhd0N2ZE1xWlJnUVJFTDdNUFdDUEhzajZtb0ZKYkRFZlRkNWtTVnJtTWZ3MjZjejYyanNDdFRkZ2QzcEVlMnJRME1CYVpGTE5PSHFRTE94ak5ybUJQZ2pjTFpidlRMSjU0bzhodG1kUEJBaVdrOE0tQTdhelhPdUhDOVpNcmYwMDZwTXd6b3dsb1lkdWQ5eTIyTVpHc2F3REF0UWVGZmhMcm53YU91SF84MWprLU83?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-11-23",
-      "c": "시장",
-      "t": "Kremlin Dismisses Reports About Alleged Nuclear-Armed Satellite Launch",
-      "s": "The Moscow Times",
-      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkl5TjE5N0tlTC1XaklSQVBKa3ZIVXpaTC1RRGV3T0EzamZOVHhRX1I2bEppeExnNE5NRjdsQTRscmlLeWZvYlF1c3lRdFZfMDVPYmxwTW1MOUNEYWhsUEZ0cjg4NkJVM0VtLU1YUlVLMjhHR2hDbVMxN181cGVwMDZ4Rm1qU2Zudmd3aVF4T3BKcW5hRnBuWUljcG9yOFR5RDV5RnBWSDhvZDY2dVhPWGRLNU12c1EwU3A0?oc=5",
-      "x": ""
     }
   ],
-  "updatedAt": "2026-12-03T20:52:50.282Z"
+  "updatedAt": "2026-12-04T10:31:36.313Z"
 }
