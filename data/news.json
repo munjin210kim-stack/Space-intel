@@ -2,6 +2,96 @@
   "news": [
     {
       "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "한화, K-DEX 2026서 우주·AI 기반 '초연결 통합 방산 설루션' 공개",
+      "s": "비즈니스포스트",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MMjlncWpjRGY3OUFnQVdNdXJBdERnTXFLNkdkRXFndHdZd0l5TlRwOUdJS29yQWRrVENTYTFiVDltMjlYUlUwN3NTeWtJZ09UT0RyN0ZDRENGQm9aNWoyU3c0dnhmQ1JCWWxSeGV0WkxjaEE?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "우주로 가는 한화, 독자 발사체 HLV·초고해상 위성 UHR SAR·차세대 K9 공개",
+      "s": "위키리크스한국",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BdjUwdnh4amc5dlJybXh2UjRKN0Q5R2R2VDBTUVI3cEN1cUJ4UEdxd1prX1JkRjBYbUUzbzNJNkJfTENYT25HSUY3eE1iMmc3X1NPS3JRWjBOcEk0dzVzYlh0M0FIYTk3TVRiVkgxRGg?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "독자발사체 내건 한화, 'K-DEX'서 통합역량 과시…우주 주권부터 국방 AI까지",
+      "s": "파이낸셜포스트",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SQ21qUk9icGlKbWVIbV9FZllxMjBkenNxTV9rTnJtbUttRzc0emZOMmVEQXdVZWdDVWFtcVJ0UXJqS2M1UWc0aVduS1FXckhHSEd5aWFuQU5BVlc0VlNVMFBsVnNzZWc2ZzBGVjhSZm44ZHFL?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "한화, K-DEX서 우주·AI 기반 통합 방산 솔루션 공개",
+      "s": "머니투데이",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtVFliNzFseWU0eHRaVmxFMHFzcUVHODRBWmxicU1lOFpRQ2lDZlExR3VmTlQ5TFNXSDk0THd1dkJxVTg2MlVRSVdxSE5XcXc5cnhNNkh3X2RwRDJpYWE1eDZFejZDdWdGWmNoatIBckFVX3lxTFBYNW11UHMwOERwREMwdXlSbkE1Tlg2b2RZVjFpY1U0d3pZMVpEZ0drMlpablB3amh3N0tZS2I1emlKbTBNREVpODhDNy1URjRsYndjaHFrcmhHalF2OGhOUzR4dVVIelQ2WXBpR0lfRGI0QQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "한화, 'K-DEX 2026'서 우주·AI 기반 초연결 통합 방산 설루션 공개",
+      "s": "https://www.2news.co.kr/",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdWtzMGRrcVVQcnVMeVRhVlJIZ045NXBlTC10MUhBYmJxS2dUeWFPNWp1U2NOTzYzUkRfVWFydExYdWN5ZEE0NUlqcUdva040VGxYTS0zVXlIS2E5TFJ6OU9pYWRRdFNO?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-07",
+      "c": "시장",
+      "t": "화성특례시, 수도권 우주항공 거점 실행전략 구체화 착수",
+      "s": "디스커버리뉴스(DISCOVERYNEWS)",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLbXEyS093QU5VWGV6dmNCSTNPMWx6VTFZcTNQLWpfUEVVYkdlY21UU1M1bHlZMGxvSDBuQnAwWXZoN2xxZnlMcEwzb1F0cmw1YnB1VjRuWlBNcTVFQ2ZWUEZNeXFwWjZwTXkzT1hVZVMyZw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-06",
+      "c": "기술",
+      "t": "[단독] 재사용 발사체 기지 ‘제2우주센터’ 고흥으로 낙점",
+      "s": "조선일보",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXBQdWtYSGV6UUlhVzJIekNrYUNid1J4LUhJdHgxQzlDSzdKZWw2MjlTVDBNNjFBTnJmUkFwaEU1anlXdXN1bTlQOG50aXFTY0x4MVZYZVViVFBHS3luZDBtNFVaU1h2aV9KMy00M0JWQkxEc3RRSFNoYlZmclNWVlJ0Yw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-06",
+      "c": "시장",
+      "t": "화성특례시, 우주항공산업 추진단 회의 개최... 육성 전략·핵심사업 논의",
+      "s": "세계환경신문",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0eVEweVh5VE5LRjdHSlZVUzFSZlR2dVYtWEpuUDViMnBEUlF6SXo0V1pKekFQWklfS0VhYTZBZ0Itc2FzOWhMYkJrdDQ4QkZWNDQ5QkIwczVvRVpUdDBr?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-06",
+      "c": "시장",
+      "t": "[한국항공우주산업 리스크] 장기계약 4건 공사기한 지나… 소해헬기·FA-50도 일정 조정",
+      "s": "뉴스클레임",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Na3RZQXRPcm5iTEtvUDJleVZMNkJtbVBZNF9wMm84a3hpeHdFWENzVkZGTGhGQ1J3QTY4NUdteFU2VFpsaG9yWXAzOFJ6c0dHNDIydHlNVFBuV1V5YlBoT2JwYWxmUW1jTGI2WGRkclTSAXRBVV95cUxPNGpTTGtnYlA5R3J1dE1QMFVfOTNyLXdSOVhYTEZpV2RMQjRaSDNyTlIyb2hKdWxEcndtOVplSjM4UmZtRXhvTjdWdHVxMWVjbHpTMXB1WWlobVRHTkdNQllHaFdHbXpQUXQ4ODRhclFMTXQ1Ng?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-06",
+      "c": "경쟁",
+      "t": "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
+      "s": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFR4XzJpczRSYXkxbnN2S0x3cnZ2WVcxXzRMMVR2WlU5RDRtWndqMWI4cFRtOTI3dzNNNHJjYllmVHhSNVlGOTh5V2prcFhvdnYway11T0dXcWoyUW9SaVJaTW9Xd09CSVNGb3N3d1BqUEtPZWFVZW1fOVRHMThpX3ZKM1I2ZWJmV2o4YVUtRzZSYXEtSW90TTV4Q0s4eVhKWEx2WENR?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
       "d": "2026-12-05",
       "c": "시장",
       "t": "누리호에서 달 착륙선까지···한화에어로, 우주 수송 사업 키운다",
@@ -133,6 +223,15 @@
       "t": "Rocket Lab and AST SpaceMobile Outrun SpaceX as Launch-Slot Scarcity Reshapes Space Trade",
       "s": "BigGo Finance",
       "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CaHZtRTI0T3VGdldnWlczemhLVmVwV1Y1Z2U3VG1xb2JMQWsxc1B2bGExZHJEaWQyUlJXX3JSYXNac0JISldqS2tERkVSQkdISWpQSk52eFIzSWlibG14aW9jZ1NBQktmVUM1eDQtM1NJdG1vZWc?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-04",
+      "c": "경쟁",
+      "t": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried",
+      "s": "Smithsonian Magazine",
+      "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSG5ydXpKS2FhTlNMajlzLU9IY2g5Z3FZWktVQjdtSzZqeGZ5NGk4SVVqcmxmcGpNMWFld2Y3V0N5QjVCWVI2eVkybjhyY3RNbkJ4a2tpVElTbm1ldFpXSnNDTndxT0hjZS05c0NDOGJuZ09sU1Jkb3BlN2VQV1ZYZXR0dzFNRDdMSmhLeURaMXNKZ2xqb3Q1eWFKXy03dVZIekh1TmdZZjZ6RFEwdVotY1lwN0h6TklzUlhzaHZ3bFlaWFg0R19GdEZlb1pvZmM3dG1VR3ByTjI4cTNoZjRmamJCUDJJYi1MS25FZVFrS1k1VndiSHdzS20tWFd2akNvdWtfLTVoWmVqYkZqYUE?oc=5",
       "x": ""
     },
     {
@@ -793,87 +892,6 @@
       "x": ""
     },
     {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "방산 수출에 민항기 수요까지…한화에어로스페이스·한국항공우주 '날개'",
-      "s": "핀포인트뉴스",
-      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MamhuVFNzLXVqdktlRl8zR01HWlpBdlI1WEx6SF9obWd0WTBaUnpYUXBpcFZaQkcwUk4wY0lsdVo2dU1BRHVZbjVIUzhWb05pNlBXWFB6UmoxaUtfRTIyYnhlVG1uRFhucVV5Tk1CZTZoM2_SAXdBVV95cUxNaHJic0lQTkhLZ3VLbkh3dWN0XzNUR3M5TkMtNEpaOWFiSGhKQzhRb1lGejFHSGZSb0RvQWh4YlZhdU1lTWRRblcwMU1JQ3pMTWtBam9OT3FIZThsbURhQTlSekZLX190UFd5OGRzLUVFa1Y0OVNpNA?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "순천서 조립해 고흥으로...우주청, 누리호 이송 절차 점검",
-      "s": "KBC광주방송",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ubDlKdUU1RXV6UmNQTDdpOGY5ZVZjZ3NaMmx5cTBOaUZuZjZMcm8wVW1XWFF1NGF3SUY0eTBOR1hVaWY5bnpYVnNreUlBNk12aXZSWVhZZks3R2J5Sl82eQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "KAI, 국가품질경영대회 7개 상 수상",
-      "s": "디일렉",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOHZmTENaZVdrWWxVNEFwNXk2VEtYZ0k4RHU3N1NJSElKZVRWdGdXNGd3d2tNc3lsdDF3S2pUczdVVXowZXcwTGRkTE1rTXhiUk9wOHlIeURvODR2THV0QlA0bUg4QQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "KAI, 국가품질경영대회서 7개 상 석권",
-      "s": "경남뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQ29pUk9LNEN6Ulh2aEVveUdIUE4zUFJVSzNrSFdrVEpkVTJTbHQzeXBsNjUxR2VKTGZsYXZTMmUzYVJzWkxIaVBWVHNtcFl1eU54dFlyemU0RjRrWTc2MDhGc2dDZWdN?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "KAI, 국가품질경영대회서 품질경쟁력 우수기업 선정",
-      "s": "천지일보",
-      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xT2VlSGNmNEN5UDdjMkt2MGY4VEZBcy1FNEpwa2FocVlzX3o5aWhZM2FvWEFBZXlJRmRIaFp4dGJObzgzd1F6ckVLZlRqbEdLZVZHR2J1c01tcVZoNlZRbENxZW5uUUJLLUE?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "[사이다] 4연속 성공 누리호, 상업화 위해 남은 과제는?",
-      "s": "YTN 사이언스",
-      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54aDN0NFBHX0Q3SHhqbGhrQUYtUXhKQm5uWjJDblFSZ1hQbmpPaG01a0xtSWREcF81SktnRkpKaU9pYS1IdGF2MTFxSGNGTDNVQzd5eFlydzlxOFI1RmdUX3lpUl9GODhmdFpaTmFPVlpTd21lOEIzV3BFWmhPbWs?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "정책",
-      "t": "우주항공청, 2027년 누리호 6차 발사부터 누리호, 바닷길로 이송!",
-      "s": "누리일보",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tVHctR3U1UnUtLVRHVVVjUkVhYjd2RkVSbHJkbkxzVkxWX0FDNEpibUtMMERZMFdReWEzNEpfUFBPYjNuNW5GcVBVbVNlS3luZDdJWmc2bU00YXV1?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "정책",
-      "t": "우주항공청, 2027년 누리호 6차 발사부터 누리호, 바닷길로 이송!",
-      "s": "시민행정신문",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GRzN4d25qbEl2MU9kc3R6dXlqend6MkE0cEt1d2EtNE5QSzdrMlVtaE9mOGJSNVRvSDhEQ0E1b1Y4R0h4NUNlSHhLazhsNHZSc2E1d2lmVFpEdldzQTNvUGt2MVZ4aE1CQnZFRXZB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-11-27",
-      "c": "시장",
-      "t": "KAI, `2026 항공우주논문상` 개최…미래 항공우주산업 이끌 인재 발굴",
-      "s": "디지털데일리",
-      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02YVJmZ2hjSzRjNldjd243S3pPWDlKel9OTzJ3ZG9lSGdwTm1jOTVyYldSMm1UY0g3ZUZaMEhURHZNUVRrd2Iyd0t4ejFqelV2MC1JZEdRWHFldUdTUnFfemF6VC0?oc=5",
-      "x": ""
-    },
-    {
       "r": "gl",
       "d": "2026-11-27",
       "c": "경쟁",
@@ -943,6 +961,15 @@
       "t": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
       "s": "The Conversation",
       "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc09KREZyZHN1VXBsYVI1TWVGY2VfTHdHVE1tbW8yZUNJZHZsVWIyd1JQV3ZMU3h1eHlsN19TXy13bGFnNW9sS1I1UFg0X1Z5VWZhS05vb0JLV1Q0YXU2X2JIcnBGTXUzMlplOHBJNDU3Y0NWREcwcmhLZEwzVUVRekdQZEdlam1sTmhKcVNSSjFhb3BTM2REblJGR3NYelY4UHdCUHlsdXBacXowaU1DbFliMGZGMkJBNmVOckVaZ1drYW1sYTUzRTRQNF82VmhWYjdXR21LSkk?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-11-26",
+      "c": "경쟁",
+      "t": "US approves SpaceX plan to send a million data satellites to space",
+      "s": "BBC",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMGNuQ0YwUmpnNHZpaThEbUQzVEhfZXB3ZnNpRk9Renc0bkVxQm9CbFNRU3lXTzlfYmlOT0R2aW1Bdkl2YmtsUXpETGs2bnZQNmtlSlMtdnRpamc?oc=5",
       "x": ""
     },
     {
@@ -1052,34 +1079,7 @@
       "s": "Sky News",
       "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVGtqVF9Xd1FEV2ZiTDFhak5wU1hhQlZ4LWFPekhRRk8wb1NvVC1tTExaRThjakZ5NklhRDhYbzRwZkcxdWNNMWtzS0lGUTJpUnJrRlBqRllVUnRtc2tTOEE5VGNpNl9mUjFtclY1WU96MXNoTDhiZ1ppbVhnRkoxNHg1TEtPdHh2cWFWUWlHSVBPdjFfRWxSZ0dBRWp0VHdQUWdlTm5KU2wyQQ?oc=5",
       "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-11-24",
-      "c": "경쟁",
-      "t": "Rocket Lab Sinks 13% in a Week. Its CFO Still Sees a “Very Strong Uplift” in Electron Prices",
-      "s": "TIKR.com",
-      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFlHcmNVYlJBQVdwY3ZORUgzOTExU1JEc01DaGRZSkhZM0k4R21zM1FwMXA5Tkd2QlJjcDZHRnRpbVhtN1Y1V2RaWXBlNE9uZkxCNU5wRkxzNjN0WXRzdnVkWG9QdzFsXzA3VjZTWlJEWGJtOWY4dWdPTGY0VzltNzVKNUNLV1owTU9hN1pvT2M0ekZWT1BkclRUenUtZTJYc1dudks5SGVNX1ZFV3FpMVhtM3k?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-11-24",
-      "c": "시장",
-      "t": "Russia may launch nuke-laden satellite by year’s end, German report warns",
-      "s": "Defense News",
-      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWHZ0SmUyUXNIZ0lMckxGSzVTY1JWR0o3eFBwUkg0eXBvZVFvRTdYQnBvRy1kMTN3cnhrRnhmMVdmc0Y3Yi1mWTJqd2NlamJ3Um52akpwSmJSaUNWaVRUMFAxajhkTXlVT1puR0NmWVJrZUF1Z3ZpQ1c5d0NmcW5TeTZQNm9sOS1TdXhwemdVWFpoTUVzMXlXT3FmTURfMTRtVTRJOXNwWF9QX0stZDdOVThvT2FqUDBnYXFvUUx0RUdCVTA?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-11-24",
-      "c": "시장",
-      "t": "Korea Approves $260M Goheung Space Launch Complex",
-      "s": "shattered.io",
-      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTFhd0oyZkxUUGJuN1UtcmZ5UnpSUUR5cGgyQ29yWEUyN3lQakNUWmhtTksxOXpCSWdhMXJ0YUNucHJTQ185YU9GRnA0NE9mYm9PMzFOa0gzM09CQU4zd211SlI1b3pDRWhrVEd2MkQyRjNFQ1JVZUxuNXZMUUNjQTdpZWdhRkE1YVpvc0Nxcw?oc=5",
-      "x": ""
     }
   ],
-  "updatedAt": "2026-12-06T02:06:08.591Z"
+  "updatedAt": "2026-12-07T02:17:54.026Z"
 }
