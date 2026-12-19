@@ -2,6 +2,105 @@
   "news": [
     {
       "r": "kr",
+      "d": "2026-12-18",
+      "c": "시장",
+      "t": "누리호 다음은 독자 로켓···한화에어로, 민간 우주수송 시장 정조준",
+      "s": "뉴스웨이",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84VHJLVHUxNkpCNFpzbHlNLWxLTWNLUmJTMnJQaFNZeVN3dGo1dWJQanFOYzM4R1BJVWlKTVA0RXl0alkwaU5TOFRKaHBFbXZMMERFaG5nVkhXNFJXQVhueC1TTkpUX25GZWc?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-18",
+      "c": "시장",
+      "t": "한화에어로스페이스, 독자 발사체 ‘HLV-1’ 개발 가속…글로벌 민간 우주수송 시장 도전",
+      "s": "Korea IT Times",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wMDJ0YXRvQ3h2b3FWMS1YdExLQ3JYX2wyX3hFMW0xMG9JOVROUmoxOVV0cWplakpuN1BxNmloU0diRU1SRUJ1bFdfanVaVmg1TExqQl9ha2lTUGhIYkNWX2xQODNMVmQ5aS1ENkhqWEg?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-18",
+      "c": "시장",
+      "t": "민간 주도로 달 통신위성 만든다…2029년 누리호 발사 목표",
+      "s": "뉴시스",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOY1UyMXlwZGdFX0txX1Uyb0N2R1lMTm53Y3hMbVZIQmhxN1lYTV8xX2NHSks5dkhSSmtDTENEcS0taXRzUzdRdUFGNmpybDNlYVRvVkZXNTQycXlBQ0NOcQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-18",
+      "c": "정책",
+      "t": "여수해경, 누리호 5차 발사 안전관리 공로로 우주항공청장 표창 수상",
+      "s": "일간투데이",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hRUE2MEZ3S3VXcDhoems5VTd4WkF5M19pYkFGbHNqaVBVWjNHN1g5RmVKdUtJVUVLbVFDZHNhUHkzV0s5bldpRzNkeTRyXzR4TnNreTMzdDAtbTRxNTFMWHEwU1MwVGQ5c3JB?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "SpaceX Falcon 9 retirement talk 'a surprise body blow' to space industry",
+      "s": "Florida Today",
+      "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVTZNOEVFdU00VjZabFlvUE9uN1U5R2dGd3RPY2dtcS1zYzEwVnNiN3VpUENRcklCUjVENFV3eWxIMUV5OXdqNjk1akJtQ0lTeFBGaDc2MENnTjZ4Vk5ET252WHE3M1VGejVGYWNudTdJaXpHZk05WEV5U0N0ZUxHeWM1X1VyWWRyOWlRMWo2UkFaemZHVFBXM19BMF9XTTJSWG9mLTRDWmd2a3NiMk5YSDdOTnBjNFlHVFR5eGhJN0g1djMwb3pzWWM4S01mb2NOcHVJb3RpUlRhdllYdGZFWFBnMy1lTnNMN0llbWRWMGppYUdkX3gzVlRCa0xIalF5My1ROQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+      "s": "Benzinga",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3ByRUJGeGtwX01vcFlKMFdrYXE3OHcyWWVlZXVscGZTal9PRnF4cHQweHNsY19zTUdkVTh3RUxoUnBIejdSYktBck1jSHJZMmZGdkk4aEs4T2FlTzkyb2xmQllWWlQ0Q0h1UDBKQXR1RW9fMnhTS2poS1RkdWJPZ21TNkJzSEpmR2s4bW1nTGsxak8z?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+      "s": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX3pTbjhfZHktQzk1dGJBOGR0N2p1SE9xdmhGa1I4RVoxSlBENFY1UGdFZHZLYXJyOG5GY2tRZjQ0T3dVaURmYkRCRFR3Qzl5VlFmZ09vNlNaVlRWZDdKUGN6NlFMOHg2WmhtRWVya25tZzNiU3BEVkphNEgxLWtJcW5WX1ZjWi05eGczMnMxYVdxQnlkRG5iR0NjLUZHNjg4eG9MTXpJdVVTclhoSmRCUTlVV2RIWWhjaTRYSGVSQlVaTWlGd3lvcFlSeGl5dUktQVNFZmZZMW8yYmRMS2ZkdFBqZk1KSUtYRnhZ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "SpaceX and Two Other Space Stocks Worth Watching in 2027",
+      "s": "Nanalyze",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMFN5MS1JUnJQNzgtSzJiWXdkQ255YkpHRlRvejdCck5TY1l3bVo4OEs0aWJiemI3SEtkb2NIMHh3Q0pUZUJXZEpqSUhRa0NUV054Y0FoYzRNMkZFQ05BSUVQcnBwNHRlb2hoSUVlbVczVXpRcEVUcHJGVWpjVHFJZ3NwRWVtZXJUSnhIZ2RvSGZKQ2E5?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
+      "s": "BeInCrypto",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02eUNmb0hVRHR6UVdjVlBqdGtwOE9Ycm1DQVJfM1FGaGU4Y1A5TWcxRENwMHdWN3dwaUYxTDg1cjlidXd1ZFlkSU4xaEgwQThNSTRQYmpQUHRERW9iaFNvNldzTW0tS0MydU9tbjR3?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "Rocket Lab Soars 6% as Space Stocks Rally Into SpaceX’s Weekend Starship Launch",
+      "s": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNkgyNnFvN0dpMTdXREJxNEdzei1CZ0g3N1IxSmd3UW92OHc2cjM2dGEwR0IwZktrd0hxUUxrVnRSYk5ZNWFpN3lZXzF4X25iUnBLZEVQZnlNZm9hbGNFbWNhV3l2dzlRQ3pRaU5wMWE2TFRKWklOQ2ttYlliSllicnY0ZVpXNGtwdHlOSW5NNHNJcFctSHV6NFU3cXlQMGpjdjBpejFBVU1fd3poV1QxMXlhUnk5NXJxRVVycURuRE5RV3FPYzdMbGd1RXJSb2ZfT3htNDRGUmhzTFQ5?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-18",
+      "c": "경쟁",
+      "t": "SpaceX Falcon 9 to launch 24 Amazon Leo satellites from Cape Canaveral",
+      "s": "Florida Today",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNng4NUtLbUVRRUZMQTlZNUZwUXBuV3o2ZlBMaFBsS3B3cm9FMEZYNzJCQTZvcE5MWi1DODcxTlFvTnNkVnpuMWtuMjIyRkk5NHhvNW5DY0pYb3hEQ0pZbXpWWlpORFRzXzdHYmNuN3lKVmQyQTM5Z3M3b3FUTFpDY1dqYWFKYTdsMERnYTBXekZZT0ZZb010aWhnMUo1Z090ZURBWmNZNWFYaklRQlRmU2JrQ0FTOGN2OVZCTWVQQTBpdzdLWm5IbGZn?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
       "d": "2026-12-17",
       "c": "경쟁",
       "t": "한화에어로 \"스페이스X 키운 건 NASA…정부가 고객 돼줘야\"",
@@ -109,6 +208,33 @@
       "x": ""
     },
     {
+      "r": "kr",
+      "d": "2026-12-17",
+      "c": "시장",
+      "t": "누리호 야간 발사-백신 원리 규명… 최초-최고 쏟아진 ‘2026 K과학’",
+      "s": "동아일보",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iZVQzQ1ZZRVB2RDVBVFZaMDV5RzdSV2dhdlZaWE9hNm5uWFB1cmU1Zk1wSWdTV3NRSEVNSFRlYWdHVnFrTU1ob05JTlhTTHc4VGlLZkNodm5EcTZjQXVtcDRWMzlaRlJ0SnplWVJFZ9IBZkFVX3lxTE1BMTdSaFNNNy1BbE9Tb3doYW9iY193ckR1Sno4bnVGTW8tMDNXRTJoeDN1ZVdvbEFHczNOQTI3UGtkREJjU2ROc0RhWElXdW9Nc2ZzaUlrMlpGQTZHYWkwVUxUZUpNdw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-17",
+      "c": "경쟁",
+      "t": "스페이스X에만 기댈 수 없다…한국도 2033년 로켓 해상 회수 도전",
+      "s": "조선일보",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd1BDelpTV1MtVE4tdE5wT0Y5ZkVBY0JtOTJWQmp1OXpJR2lTblprcTFOWW9PbHFjZEZmWkt3aExZYzk3Nko5NHZKemJwbm9Ddl9CdVBxTTdNeXRXOW11R003Q2dIZ0QtZFAtRUFKcmhrd3NNQ1RXOE9oWi02ZzV0aVRnVQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-17",
+      "c": "시장",
+      "t": "누리호 4차 발사부터 항암제 피하주사까지…올해 국가R&D 우수성과 100선",
+      "s": "뉴시스",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMURubHp5R2w4QmFJcjZ1dVRBOThkblNiWUtVb2hOMTYybmt1ZEg3VWcyZTNLa1BUM3JEMDhlRVZxcHlEU0k4ZmROUTllMWpXSkdablhEMXFOZTNwVG0tedIBeEFVX3lxTE1NNUJ5QWxFd2R5eGhGb2VpcGdTSWlEVnM4cXNYT1lrX3pHejRRTXFWdnhQOHJvSU5LVlBkWm5TTWJVZWs2V1BhaGRQYlE0eG9iNkppMnVDbkNTY0pPS3pwbjlHcWZ1eGJOUTdXVjVhbk4tVjFFdG9uZw?oc=5",
+      "x": ""
+    },
+    {
       "r": "gl",
       "d": "2026-12-17",
       "c": "경쟁",
@@ -151,6 +277,24 @@
       "t": "Space Stocks’ Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge",
       "s": "ChartMill",
       "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0JmQ3hrMWl6eU82Y1U5d0hoYzNBM04xdkVWZWdwZTZQWUJPSjNLYnpTT0xqYS13RmtGX0hUX1NOOWRvQ2J1VlZvMEI4SWRNTVd3MG0yNXBFWTRwajFDai1DSTJ4Nmo2RVh4Szl3dkZUYjRQMXJxUmRUZjhnOWg5cUYzcHpNdFNVc0dNTW9YQnJPZ3lFWXFqS1Y4eHl2UjdXRWExWUFuaERBajE3cUNGallOUHE0bzAybEVWMjJLcnAzSGs1dHNyWW1yRmpobldTZjZ5NlJJRF9PaXc2c09hOGZtTQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-17",
+      "c": "시장",
+      "t": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "s": "Space",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTjU5aEMxdGRRRlZrOUhGSURXREhXdGR1Zk1TYWZnRzQ0TVB6UGxiMVZYSkVxUDFNdzI2Z3pfeGtmMmRUNFRwZVhsWXZkTmxtNnkwWUZTbmlxNjV0aWdJNHpJd25fa1B0b3lHeGJ4bVZvVEV4VmFVdTNyZjdUS2RINjU2OEswa2d4dkRMemxrNjBWSnZpQ0g2WEozRHN0SjlEbUZCQWVnZ1p0SjByNWwxb0hnM3ZTLTFjNlZucQ?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-17",
+      "c": "시장",
+      "t": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
+      "s": "Spaceflight Now",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl96YnZoUDFWR21uUVd5NF95ZFdLV0dvd2lnZXBaRWw1Y2t2amxwaFE4VklEVUtyZFFpOHROYlFGV2xMbzAycVR3OE1DcUJOQlJleTV4RmRKTHZ5WHFfeDFac0w0czZiNmV0YW50aTZ3RXdINTB0RWd5NWZFclR6bXpEMnNuLWU5U1VuTUdOMXBTeEtUQkxFN2xMUmE5UG00WEdnNGo3M3g2VWdIcVBfZV9PTnBJbk5ua1ZUUA?oc=5",
       "x": ""
     },
     {
@@ -208,6 +352,15 @@
       "x": ""
     },
     {
+      "r": "kr",
+      "d": "2026-12-16",
+      "c": "시장",
+      "t": "최종현학술원, 우주산업 육성 해법 제시…\"한국만의 입지 확보해야\"",
+      "s": "파이낸셜뉴스",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44MGFfaTV4QXhxZkphMm5EOWRZQmZGOW10djlVLV9YT0RVWFp1UXRSX3Y3cDdYRGZMVUNOQnJ2XzRVVE1ZcHFTR2VYYUZ4ZVlGal8yS3h4bklZUQ?oc=5",
+      "x": ""
+    },
+    {
       "r": "gl",
       "d": "2026-12-16",
       "c": "시장",
@@ -241,6 +394,15 @@
       "t": "Competing for the Trillion-Yuan Commercial Aerospace Industry: Shandong’s Offshore Strategic Fulcrum",
       "s": "36Kr",
       "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40MHdtY1k5Q2lfeEUxd0dieHRfQU1Cd3htQm03NWhITzFZNjR1V3ZKeXdLZzFoanlzeW1qUzN2dU1YcFpmOEEzUC1Db3BEekgzU3gw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-16",
+      "c": "경쟁",
+      "t": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+      "s": "Spaceflight Now",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5",
       "x": ""
     },
     {
@@ -295,6 +457,15 @@
       "t": "[K-방산 대전환, 글로벌 4강으로] ③6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
       "s": "뉴스핌",
       "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zNVNEakVDel8yX29MUDFFYkk5eEZicFVfSXZ5ZmlSaGtZMndLRlc3bUN1NnNnNnp4SmNaOHpnREpKSHlGWjJFSEtWUXpkR1ZPemF1YnM0OWRWSGgw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-15",
+      "c": "시장",
+      "t": "우주사업 온도차 보인 母子…쎄트렉아이 흑자 확대에도 한화에어로 우주사업 적자 지속",
+      "s": "스트레이트뉴스",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQ3Nua3M0aHRXT2V4YlV2ZFNRMlZpanFoX0ZmTVpIcnp1RU45THRtX1hhX2owZjY1MnNWS3hKbXdhTnMtX1h1X3h0bW5jYWxpSVZKelRDeGlzTm5NRXRXOWpoMTZzTTl4Q2dRMU40cVFUT3fSAXdBVV95cUxQWVhua0xLYnNhSEZEWU9PNmtMTzFaaWtiSVpJbkhORFFfOC1pblJxdE9nQlg2U3kxZVlrakE4QTRkTzFRSmNhN1FkSkpnaGtpVExPajlNYUxZeGQxSXdIbkRxR3lCUU9Ha3BiblhZa3JJVFpyWnhLVQ?oc=5",
       "x": ""
     },
     {
@@ -694,15 +865,6 @@
       "x": ""
     },
     {
-      "r": "kr",
-      "d": "2026-12-10",
-      "c": "시장",
-      "t": "대한민국 제2우주센터 건립지 고흥 선정...우주산업 본격 도약",
-      "s": "KBC광주방송",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51X2ZfejBWU3o4SzNqcThTTXVhVXhuTFRHMHY2aDdVLWk3NzZ5Tk55LUprMlc2QzlPOU9KdFgyXzhmSF9IY2tpb0FQd2VCWkRRRXg3WkNYT1N4M0RRWVM4bg?oc=5",
-      "x": ""
-    },
-    {
       "r": "gl",
       "d": "2026-12-10",
       "c": "시장",
@@ -745,78 +907,6 @@
       "t": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
       "s": "CNBC",
       "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBR1NZb0YtTDhJSkFzRTRUQjczMEV4dlRjX1BsdWVXcXVJbkRGb0tQdVd1OG54NGtPSGlKMFBlbkcxVFJYbTNjMGVCUWUwUTdjMzB2SWZKRzNlblROYnZkRm5QamdKdlhZMEhaYkNlSUMwMW1BWmFZZE5ia3hfdw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "한화에어로, 노르웨이 KSAT과 우주발사체 지상 인프라 확보 추진",
-      "s": "이투데이",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14T0hRbC1OR2stTmMycWNHMTBhQzVTeUZ0MV8zaF92WFBtUF94Vnh1S0MwbE1qNHZYRndCRXdVZEl5T1VMbDIxbmlyNDB5NVkzUFlNOHNRNUtuMk84U21TRGdONDR1VTB3RmxjdXRB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "[현장 쏙] 한화에어로, K9·천무 성공 이을 신사업은..드론·우주 정조준",
-      "s": "한국정경신문",
-      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFQjdDMXdncUdUdU5takJiSzl0YWMtbEJqY05uUWQ2YkFsZDhRYkNjUnVEaURHaGFuTlJUY3F0RVdTbjdBVVZ3WXBrcFYtVjkyMWc?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "[K-DEX2026] 한화, 사프란·MBDA와 다연장체계 사업 협력",
-      "s": "주간한국",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43QmI2a191eHJUVjA1TV91NjNzajZjUTIxSEdYSDB4Wl84UkVOd2FlYTlkRF90NHhUajBQQU4ydnR1TExHVmlIT25BQ1kyS3VvS1BUdjg2aFJaUXNZdEZwWnhtMHVPMzJoVWhiWi1VUXPSAXRBVV95cUxPdll0XzhncWdjVFo5Z2tCMU9YeUdKTWtCVWdzdEdQQmJPdXNGTGp4bWNGcjJYWE5hcXBNM0x3bUFmSGVYRy1INEx3QkctcHVveE9mOXVmOXhXSUNYYkttbGF0Vll2S0ZlOFdMQWR4YjhuVlQxTw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "[K-DEX 2026] KAI, 우주항공 혁신기업 발굴부터 IPS 인재 양성까지…산업 생태계 확장 나서",
-      "s": "뉴스투데이",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xWVZuRTJWcjVjalVkaGIzZENlSTkzZ1I5Tlk1WG1uWGlXSnBXY1hjeW9GeEFxUTJqSWFqa0pOeGdiSGY3cnJnSkpyTVhheWliQm1jbTF1QUZXTVZndnc?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "한화에어로, 우주 수송 서비스 역량 강화",
-      "s": "디일렉",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KNmpFcjlBUWVfQXFpLUZzU0R4bmlkZUpLU0w0T3lFVzJGazhOanJGejhmSWdJNXk3YTNndFJiYjFmSkNXYXFBMEJWMXRTcF9kTkdoUDZWRklDWHp1Zk9MM29mOFVqUQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "한화에어로, 노르웨이 위성지상국 기업과 우주발사체 운용 협력",
-      "s": "연합뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZlE2MDViWUJhVGVweUR5eTF6a04ybC1WcTEtanJVRDhZTm5lckxSdWl2M1Z3cjZhTnVrMnA4anhBSWw1Vmc0eTU1dDVjbllfVm5wa3A5elIzWDjSAWBBVV95cUxPZWlvVThQTE1STW1RVnZBTnFoQ05KbFFjdThRWFRNaVoyT0tQZ1pHNlhjaktDWk5tSUxPdUFzX2lSQkZCR01OOXpFa0pTRDNnYkRMdkRYSEhUb1VHbnFPYnY?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "[K-DEX 2026] 한화에어로스페이스, 글로벌 우주발사체 운용 인프라 확보 나서",
-      "s": "뉴스투데이",
-      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcVFleWNFQmRINF9XQkF3UW9iNW5BMWE2aWhjNGswVm1jX0VtbkEzQUtlbmlzNkpxS3VMajljSEJoZWVrREwyeVR3ZHBmNm9zUndNUEl6MUVzSFZLeHc?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-09",
-      "c": "시장",
-      "t": "‘제2우주센터’도 전남 고흥에…나로우주센터 인근에 짓는다",
-      "s": "동아일보",
-      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04RDlNVEdRd0RtbVVpNmhGSVFPQXFMd3ZSSXVRZzZXV0VxeXYtNVdYZDVnd0dicHl2UEtITDVLMVJNbmRpV0dDbzhVV3hTb2RFVUQ2b2J6UnVVc2NZb3lZazJGb1AtZkN1ZkxSaElHa9IBZkFVX3lxTE1DTFVDRTFUa1RwS3pNQnpOallKa1o1T18tMlJYM3BPZVI0Y2d1cWl4M2NoOTZSUVlnZDhtbEU2S01Eel93d1NYX0NLeHdlbU1sNjlPRURfYkNoMXJPUW5PdjNYeWpBdw?oc=5",
       "x": ""
     },
     {
@@ -989,97 +1079,7 @@
       "s": "Moomoo",
       "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0t0RThhUEpTcy1xa0xjRWxwa3h2Qk04amQ5NWM4Nms2THoyLVNHNEczXzNfR3pXTFUtMVgtbnRhNDVNa2xuSnpRUzRpeUIwMW9nc05yUU1ObGtvMTlPSF80R0Z4bTh1eFI4NzREelplRUxpTXZvM0FoclNRbWhNUUlMVFB3Y2VxUXZxMkZCMjl6TUMweFM4ZlFkNGpWOHBvN3g4Z3FSVjJEMlQzc0tmYngxTXQ4eV9Z?oc=5",
       "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-06",
-      "c": "경쟁",
-      "t": "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
-      "s": "TIKR.com",
-      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFR4XzJpczRSYXkxbnN2S0x3cnZ2WVcxXzRMMVR2WlU5RDRtWndqMWI4cFRtOTI3dzNNNHJjYllmVHhSNVlGOTh5V2prcFhvdnYway11T0dXcWoyUW9SaVJaTW9Xd09CSVNGb3N3d1BqUEtPZWFVZW1fOVRHMThpX3ZKM1I2ZWJmV2o4YVUtRzZSYXEtSW90TTV4Q0s4eVhKWEx2WENR?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-06",
-      "c": "경쟁",
-      "t": "Satellite CEO Sees “the Biggest Mismatch of Supply and Demand” in Launch History. SpaceX Holds the Keys",
-      "s": "TIKR.com",
-      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHpDdkdBT1NDNF9WMm9JRUFNQmhQRERXYTV4SWYxQkNwQzZRekoxb0ZnVGJ1ZGZ3bE12dENjWkxNcnZLSVBEY0RjYWFIMGNzbjVCV3UwYjlwbDB2c1pLdzM2OXljalpWSFJuMndHanlpUkluVFFtRGhTdVFFRXdHME0yUmJNYUV3dUJJTmZGZ3FYNzhmR21uU3Z6cGRHNEVKVEd3TXoyYzBMVkptclRxcUpmeWVFQzg1QXk0MGZsTjVLOHJk?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-05",
-      "c": "경쟁",
-      "t": "Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 2030",
-      "s": "Nasdaq",
-      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDM1eGt3dXE2UG1iS0VQYVRSbVB0bVNLWE5RMkE3SkZSUjdXU1lGMG5iSnktYnU0LWZ1YnI1MDBnODcwNVp2bGxmMmJseTVwVmVSTW9UR0x6LVdfR253Y0phZUp5b2hsTi1RY2NwbVphY1J5djU0ZGZtN0pfa3A0MC0tRlBKWEZYWjdFMTZrOWNlN2JTNVBPLUxnUWlpVUtnSkJKbFB4X0MyOVBtOFQ1VmRDZHBwdDZIaUEtODhB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-05",
-      "c": "경쟁",
-      "t": "SpaceX launches intelligence-gathering satellites for the NRO",
-      "s": "Spaceflight Now",
-      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-05",
-      "c": "경쟁",
-      "t": "Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 2030",
-      "s": "The Motley Fool",
-      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdXZaM3B3eVVLYUZxNi1iZFlERW12cHpqclk2ZlRDQVlqLTdZQXNPdmw1bEt5MTVFYkFBQ3NHc24xUERiaHVHVWVTa0h5YUt2aEFSNEdCaWd3bmdHZE5vdGk0SUlrdDU5czFKSjhKY2JFaXdXdTI0WlpRanMzNDR4X2h4MzRwVmVhWnpydllHbEpwY1pzUnpfaUtzaTYyLXlzODh2TkdGWWdKcXpvUWVaV1Y5T0xzUjRFb1pOQ1BuRTRlYlBSN0NFcklBUEtxUHlMMlFNQlVuZw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-05",
-      "c": "시장",
-      "t": "Falcon 9 Shift Could Leave Up to 100 Launches Short",
-      "s": "shattered.io",
-      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzkycnZFQmczWDBLcWVIODVvNmY5UFh1V0x3Q0hqOUQzcDV4T090SlVLSEtwS2VNUUcxMmFtMkxwUHBxd3UwMmNURmZpWlhOc1gxOE4yeVBkVXI2cGNNTnk3YzNnLVFRLTA0ZkstVzZSTEpxdkpuZ09sWm93V21VQmFQNzdNRkpSbkgtT0RQc1dwc1B1a3N4clA0aG41UEhB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-04",
-      "c": "경쟁",
-      "t": "Live updates from SpaceX MDA CHORUS launch, sonic booms in Florida",
-      "s": "Florida Today",
-      "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU003UHQwQU1NdnB0dDRKN2RUOFJSdUZKYUdaU0dvMTM1RGlrQ1BwaldjTDVnQ0VqbzdNcDVOSTViZlRPT1UySnRmV1piWnN6end4aXhNVlQ1TE9SUUctRGpJWnh2ZWFQZGowTDdyLUU4M1V1Sl9sVkI1anhpak4tbnZudGV3ZjVwZkZOQWZWaExZTmJYZHZqNGEwaWxRbDU5bEFnWF9zcEhrQ3N3N0FaS3BrWWV6bE9RTUJMdGczNlZVcGhnVlJGTGlEV01yR1RwM3pKWmMzeVdlTVFQczg5ZFBFY0RlU3VOUFFTSEtqdUpmMlQ5bmJmUVpxTlhjbGhKX3pGYi1FYTlfaTNNWEhJ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-04",
-      "c": "경쟁",
-      "t": "Rocket Lab and AST SpaceMobile Outrun SpaceX as Launch-Slot Scarcity Reshapes Space Trade",
-      "s": "BigGo Finance",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CaHZtRTI0T3VGdldnWlczemhLVmVwV1Y1Z2U3VG1xb2JMQWsxc1B2bGExZHJEaWQyUlJXX3JSYXNac0JISldqS2tERkVSQkdISWpQSk52eFIzSWlibG14aW9jZ1NBQktmVUM1eDQtM1NJdG1vZWc?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-04",
-      "c": "경쟁",
-      "t": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried",
-      "s": "Smithsonian Magazine",
-      "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSG5ydXpKS2FhTlNMajlzLU9IY2g5Z3FZWktVQjdtSzZqeGZ5NGk4SVVqcmxmcGpNMWFld2Y3V0N5QjVCWVI2eVkybjhyY3RNbkJ4a2tpVElTbm1ldFpXSnNDTndxT0hjZS05c0NDOGJuZ09sU1Jkb3BlN2VQV1ZYZXR0dzFNRDdMSmhLeURaMXNKZ2xqb3Q1eWFKXy03dVZIekh1TmdZZjZ6RFEwdVotY1lwN0h6TklzUlhzaHZ3bFlaWFg0R19GdEZlb1pvZmM3dG1VR3ByTjI4cTNoZjRmamJCUDJJYi1MS25FZVFrS1k1VndiSHdzS20tWFd2akNvdWtfLTVoWmVqYkZqYUE?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-04",
-      "c": "시장",
-      "t": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "s": "Ars Technica",
-      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQllMeldHbkFILUxQQWN6eG4zNERfMHdyUmpiTUV0RnJfTk9KelF6MUl3N29NdjJXaXpUbXpkZ25fOFNQUE50VXdMNVNKWVVrWlRlN19zaGRvSjh5bkhnc25mV1dxdWFxN1NrRnRrbjB0NFJnZHdRREtLUVhHczVKYV84RVAyYWV4bkhWQ0lycmtiY1ItZjJyNHc0NEhlZkt4c0RCQm9FZEhJWG9DdUZrbl9Vdm14RlE?oc=5",
-      "x": ""
     }
   ],
-  "updatedAt": "2026-12-18T00:15:10.335Z"
+  "updatedAt": "2026-12-19T00:08:05.232Z"
 }
