@@ -2,6 +2,24 @@
   "news": [
     {
       "r": "kr",
+      "d": "2026-12-24",
+      "c": "시장",
+      "t": "누리호 5차·알츠하이머 연구 성과…10대 뉴스 선정",
+      "s": "YTN 사이언스",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObThNNGwydkV2eU5XQ3QzSFl5VEJIeDMwUHJ3RW16WFY4MnpvRmJHYW9DdzlHb2RJU2V2TWpFbm5FTEpyd1JvbExnQS02bkpJR0J1MEF6c2FwQnJRRGNGNk5tUTgyeDNjY1pkY0ZzT0JIc1BOMFZabnFoLTNwT2YwOHZnNElVRVk5QlkwMA?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-24",
+      "c": "경쟁",
+      "t": "Own Rocket Lab? It Doesn’t Trade Like Lockheed",
+      "s": "Trefis",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFhIdWxNcUJLeGh5cnd1SngxM0t2SVJlZlI1c3VvVC15c1FEVlpzdGZMSFc4SXUxX255OFE5blhDNDY2UVI1V1RKNE5UdTgwdUxOWDRQQXdPZVdTVTZwQnRDUFdwNW1oaXRIeDJIUnVoLUVJa01YRWFfdFNDa2RaQWxySVI3V1NFb1ltUmhjempfd1QybTEtS2ZzYzZyd0dzTGYxRmVYY00?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
       "d": "2026-12-23",
       "c": "시장",
       "t": "누리호에 실린 '12g' LG이노텍 카메라 모듈, 우주서 '푸른 별'을 처음 담다",
@@ -73,6 +91,24 @@
       "x": ""
     },
     {
+      "r": "kr",
+      "d": "2026-12-23",
+      "c": "기술",
+      "t": "우주로 간 누리호, 마라톤 뛴 로봇개…올해 10대 과학기술 뉴스",
+      "s": "조선일보",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSEV4OVBTdVk3UmlZMDF5c2VWVkptc2hOSld2YWxFQk12NTJGeDd2RTdsdlZxMS1uRndsaXNzMWNmeG01Q1hYX2dJdFNqWmlScjBwdUpuYy1rTTRPek5WcHM5UEg4aC1LMVdNQ19DNGhZX0d4dFA5dUk1YkVHUnl2cnhfYw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-23",
+      "c": "시장",
+      "t": "[포토타임] 누리호 타고 우주 간 12g짜리 카메라…지구 촬영 성공",
+      "s": "중앙일보",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44TVI0ampjRkRuQ2RERFd0bUZPMzRzemd4WDlzdjVoMm80SXh3bTNPeHVCWlphbFZtRGVvR0JRMGtSRElKVVpPWDNDU2U1WmJHQlU1WWVn?oc=5",
+      "x": ""
+    },
+    {
       "r": "gl",
       "d": "2026-12-23",
       "c": "시장",
@@ -115,6 +151,33 @@
       "t": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
       "s": "The Globe and Mail",
       "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRUEwTW9raF9yNDhrbnd2cENkbG1lQmcxX21EV2FoX0p2S2xuSXhKRW01M2l3bVd2N1A5bGVjVmszVFNZQVlkT3J2aC1iQ1ZTUWVpYlJrc0txS2lLUnVSYUFOYlFlUWxnQkFfOGtfSGVGRUhFWjBuX2hOM2VFcGJsY0pOMEVCa0ZuNnFkWEtJUHM1ZFBaMTQzWTB1UThRdWdDelYtb19FNF9ldF9URmpxLUlEUGxGRG93V3FzMXdQUE9iZHI3bE0yUlVsc0xCWGwyaDloWEw4cy1LRjBoSjIzV3k5ZDd0Ty1nMXZUcmVSaHhqcmZCMml3Ty1DcFF5Z2YyNWc?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-23",
+      "c": "경쟁",
+      "t": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+      "s": "Nasdaq",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEV6NmhHZnNySUJnc0FyQmRNY2JJY2hoaWtiUmxMMTRlTHV3WWpiUDQ5ZXV4eGNEMWY4Vkh5cVJhaXhkbF9LOUpjS1Q0LXpDbS1hRkZybHBsNEJWZFZadTk3eEpKTEJscXRpU25BV3RGTDN1cVRneDVONFpIXzdfUm9URlRLR2ktR19SbGRDa1l0WVhvaDhtV3ppN2pxRjJkaVBVeUpjNkdsdw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-23",
+      "c": "경쟁",
+      "t": "Rocket Lab Launches LOXSAT Mission for NASA",
+      "s": "Via Satellite",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1BEQTkzRE1MUTRCOERZeHRKbmVuNG5oRkRfSHpVN2V5Y2dldjloUXJwQ1I2TzBMRFVCRWswWWNGMDJKb3VzcUlyYi1WYjZnaFd4eEl6MXpBSnVETEw3R2ZSd2NaVGdmSFlrYmZ1Tmc5bExIaE1qV2h2eElMaGVPdjhxUU5jYk14Ulo2WGFQZ3JBZ3JtUFdpTw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-23",
+      "c": "경쟁",
+      "t": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
+      "s": "The Globe and Mail",
+      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMXJHWHRsUW9YQ2NXWnNBX2tTMGtMRmVBdTVEcS1LRndYNnJ0SVJHc0tSTU5UTVhFSTJyZV9BZmJnSWp4Q1JiSWJLZ2tCZHlWc2p4T19yU1RUZXJKUndfV0tVTFVsX0xEMGxwSWpzTFRkMk1obXBiYm8tdDk4ODl1blB3eHF5QTlfV2M0cEZTV2U3NmRYOXQ5dWNKTHBoTUVITkx5RDRjZ1VrdWIxM2FhYjU3NkFjMFE2Y2JzMC14eS1GZGFUNWxmd0hNR1VXSE1DX1hOMFVlRk11eTNKVkJLVUlwdGljSUs1V09va0FB?oc=5",
       "x": ""
     },
     {
@@ -874,24 +937,6 @@
       "x": ""
     },
     {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "에이딘로보틱스, 한국항공우주산업과 항공기 날개 표면가공 로봇 자동화로 중기부 장관상(최우수상) 수상",
-      "s": "로봇신문",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RS21zdS1XLW1hLUF4RnYzVm9Tamdfd0JyWjJCVk1XNnFDd3piQnV0LW9tMjNuNTFqNXUwMjhjUGZSZF9wUXg3U1pXTWduSXRHdUFGR0h4MHcxMW5LZmRmRGxFUVMydk1JYkwwUw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "최종현학술원, 우주산업 육성 해법 제시…\"한국만의 입지 확보해야\"",
-      "s": "파이낸셜뉴스",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44MGFfaTV4QXhxZkphMm5EOWRZQmZGOW10djlVLV9YT0RVWFp1UXRSX3Y3cDdYRGZMVUNOQnJ2XzRVVE1ZcHFTR2VYYUZ4ZVlGal8yS3h4bklZUQ?oc=5",
-      "x": ""
-    },
-    {
       "r": "gl",
       "d": "2026-12-16",
       "c": "시장",
@@ -934,15 +979,6 @@
       "t": "SpaceX Falcon launches data satellites for the U.S. Space Force",
       "s": "Spaceflight Now",
       "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-15",
-      "c": "시장",
-      "t": "\"우주항공·방산 더 성장하려면 스타트업 육성해야\"",
-      "s": "매일경제 마켓",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBINzlYdzlrWjAxSEs4WmJ3ck9JNDdyUy1uZmR5OVhzRGpoYzdsUGVvTFhCcklwbVFiTFQ3Sy1LM25JLVc1MEIxMThzQ0F5VkRn?oc=5",
       "x": ""
     },
     {
@@ -1043,43 +1079,7 @@
       "s": "The Globe and Mail",
       "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS1BBRDBGcU9JWHNSMmRBdExCZ1k0RFpWdVJJU1ZqYlJCdjVyci1IUUU3Y0ZLRDVFY3Y5R2lFTnRBMlM5VV9CZC1Fc1pEc1NMZXhCZENXQUZCel9DWHU5a1p5V0wzdE9xdU83TW52bEJKdTVUN0lXZVJnbzJnVktfX2p4SG1nVEhuTldFRjRoNnhqMUtUNHRockxwZ3VhQ0hEZWdaWDhhdnh2NkhuejRJczhCYm5VN0xZRWpOQmlEMkJqRmFjX0NFeFJGTzAtR2xzdG5ZRG1UelY2bUVGWXF1anNOZ1Zfb2gzX0R3NE5vdkcyS3FVZm1VeUVHZ3l6THYt?oc=5",
       "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-12",
-      "c": "시장",
-      "t": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate",
-      "s": "The Motley Fool",
-      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHpwcEN0NjN3d096Tm9JZlM3Z2dWbUoxRVJZVWt3dEFndW5xUkNqcmcxYVJYZmhndklLbmpGa3ZuTDNSa1JQMkJVWWtWSFV6UkQ5Z3VmNXdTZ002UkZnU2lIdEp3ZXhRVjg4N0s4VnVJcXh2S3FHNzJSZmcyV1ZiRFB2MVlLOFR1WkFrMGdoYjVWYmlXQ0hZYkJnaDZJSHZGVjVxQlE5djYxSFl6czFqeHU0QUtYMGcyOWtENHh5VlhnOEJsSXBN?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-11",
-      "c": "경쟁",
-      "t": "Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Problem",
-      "s": "TIKR.com",
-      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbnpnenRkcmFIYUVhNW92NFZWWF9ISU5TTmlOUTc3VTdPNDBhV0wxNzBLMGtNMGdaV2FCTGxfT2FQOUlNa3kxUWl6SElkTnVxLWhSU0E3OFZFa2pjZTltS0h3RElSVF9abWY2SGNWbXpTT1kwSDFLaTIxVWtKMjZSM1NxQ2RNeE9pN1dScWd6bGdET1pzVFhBbDdMWENLSHZtYXBQY0c0QVQteUJNQ1AwVEFzOExLVmdOazlWZlFKeGYwUQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-11",
-      "c": "시장",
-      "t": "Relativity Space enters major launch sector",
-      "s": "Advanced Television",
-      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzR1c3YtSDl1NjU3azF4ZFJDSm90QkZVUVlQR1p6YnZQUVpXVXpYTnJ2cEF5bE1IS1VVYWhVVGRRVWJkLWQzMWRnY21hMW9sVTZkcE1aS3N5RzFBY2pPSU02OExsNnQ5MkYtSGY2Z1RLY2ZMYmg4X0R6MHdiZWxHZkh4ZjhOUndJdm5VbF9IMXpUMkU2b1E?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-11",
-      "c": "경쟁",
-      "t": "Rocket Lab: The Space Pure Play Is A Steal At This Price (NASDAQ:RKLB)",
-      "s": "Seeking Alpha",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakRUR1BuWGwxN29CUUw3MTgtYjRhQmpvTTl3OV80a0tiaWktVThtd3JDako2WTNzVk1SQlBxYUwwYkh5WW5EWXZ1TFlwaFItekFPS1pDdUJUWV9vdU5WMUp4bVlJV211MzZDQ09qdUJtZkV6VWpUdVNBVWxlRk1kSDQ3OEJlbV93eUxpTEFrOHI?oc=5",
-      "x": ""
     }
   ],
-  "updatedAt": "2026-12-24T01:11:56.864Z"
+  "updatedAt": "2026-12-25T01:06:18.967Z"
 }
