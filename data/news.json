@@ -2,11 +2,83 @@
   "news": [
     {
       "r": "kr",
+      "d": "2026-12-25",
+      "c": "시장",
+      "t": "한화, 우주산업 전방위 투자…뉴스페이스 시대 주도권 노린다",
+      "s": "미디어펜",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NNDgxbnp0dDBRSUp1dlNVY3VkYndfNE1ucTRLZWpwd3VzaGo0LXlwdnd2eWFFZXJqRmgxdUEyZDZlcl9kMENFNXd2OXVGTVFGQ3BRLdIBWEFVX3lxTFBaeVdiaVNSa3k2OFQtVmVGdGl5aDlsOWtsbEdxakdoRS15YnVhcVVuZ3dpX3U4bUZmaV93T2VIbUdyWXlIaUxIV3hPRTJSUWVwbTd0ejhyZ00?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-25",
+      "c": "시장",
+      "t": "위성 만들어도 로켓 없어 4년 대기…韓 독자 발사체 만드는 이유[우주 왕복 시대③]",
+      "s": "뉴시스",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4N09FSVFXQjNTMlpSOG5ObGc1NDN0V2RWU21RbFJDM0Vlb0dtUDhkcjZMbmppeHFjc1h0OE1VMHlFZ2tid0s1ajRCbjIzQ3c2RklxVThBSEpraklzYzVxedIBeEFVX3lxTE4wV0c2ekV4V0F4Q0NLQWs1MDRvR0h0cEpuOGc2VVltcXlyWEhSb0VXLUxzdlNFVDN1Y1pJY1NLTnByMngyTGIxTnFWLVp2TU5vWGotRmNkTFZudFBkc0VVRmlZU3ZxMzM3OEwwa245U0l3OXlkUU1iNA?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-25",
+      "c": "시장",
+      "t": "‘카이 민영화’ 논란…주인 찾기인가, 방산 독과점인가",
+      "s": "한겨레",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb3NtcDJSSmx0Tm9KbFgwNURIeHVqb2YzM1JidVRrZlRGSkVrWHJna0wxYkNOZEFNZDk3bG5haHVQREdBVkxXU1MtbUlRUlNVcVNKZ3BMamVac01FNElJNGdGZ3FjZzAt?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-25",
+      "c": "경쟁",
+      "t": "Rocket Lab Backlog: $3.57B Order Book vs SpaceX",
+      "s": "shattered.io",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjc0Y0ljNXY4ejViYjBhQ2JHVGhkdFVfRGxpdlpvN2hiX1Bpd1V0V0Nfb1lqQk1uOFh5eENMVkgxWUVNYmFWZ1ltSUpMTEtMYUFzVmJHZ1JELTBnd2RsMTlvTk1XeDNNcU16aVhIT0otWlVhTG1lV0tpLVdNakZDalVpLXk1RWJ5MFZLYjgxbkxiSURhR0E?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-25",
+      "c": "경쟁",
+      "t": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
+      "s": "The Globe and Mail",
+      "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdDRqQkhjQlViYUxpalAwY18zb0FpclVxWHFEcFE3Vy1oYmJtT1oyQVAweDRJSU1hbVZfb29PQUdIVVhaVEtWNFRESi1wTHlSR1g5YWxfdHJKNEFib0pjQlNIMFdGS0VlNFJXcERhVUVTb1ZuZVlDTU83bmRrcm5EVzk5LWtIYnpNZTNCM004WnlVRW9TazNoMkQzdlR2SXNobGZybEljWURnUGgwalFIMjhwSjlib3pYcmM5NllVbWNtX3ltX2dUY1RTM3dHZGpYZDJ4a0NadzRia21VWVBaRDc1MWZPMXg2VWZQTjVKNGc0MHRUZ3ZjRjBuWVRRc0RHdEZGZUd3?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-25",
+      "c": "경쟁",
+      "t": "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+      "s": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeExITXdfWEt4ZkJCajlmdkZ5ODhWemMtSEZhNllQWFRwdUo4Uk8zMktSS3JwdG1MTDdtaHFKeDA4NXJsRTU0b2JrcmRfVkJyV2NXNVkycXJTd0lXSUJkWHFoUjhyRF93OGtCVXdhR1BQcXhHX2UtdEdqUEFGcHJZRlY5VFZJZ1RUa1NCaVlUN29IRVA0UWVlUmZMZkVjTUpmal8xZ3BjLUNOUHJWR1BkWEJ0MzlkbnBGT1FTUGRFeHVzVjBGVDhEQUV1d09Lb2ZJQ1lVVWtBNExXdw?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-25",
+      "c": "시장",
+      "t": "Armenia, Russia plan joint satellite launch in March 2027",
+      "s": "AzerNews",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zUDRYTGVkRmJ3TVpHYXJfZDF4aGxONThaVXI2MVZMUzlRaEZ0bEtsaUxpSlRhMXJkcWpzbVhZbDhQcXJYOXU2UkN1SmtlZExjLXFOVg?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
       "d": "2026-12-24",
       "c": "시장",
       "t": "누리호 5차·알츠하이머 연구 성과…10대 뉴스 선정",
       "s": "YTN 사이언스",
       "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObThNNGwydkV2eU5XQ3QzSFl5VEJIeDMwUHJ3RW16WFY4MnpvRmJHYW9DdzlHb2RJU2V2TWpFbm5FTEpyd1JvbExnQS02bkpJR0J1MEF6c2FwQnJRRGNGNk5tUTgyeDNjY1pkY0ZzT0JIc1BOMFZabnFoLTNwT2YwOHZnNElVRVk5QlkwMA?oc=5",
+      "x": ""
+    },
+    {
+      "r": "kr",
+      "d": "2026-12-24",
+      "c": "시장",
+      "t": "누리호 5차·알츠하이머 연구 성과…10대 뉴스 선정",
+      "s": "YTN 사이언스",
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTSTZYaU1OX0ZTV2ZmMUVVaHcwMHZEa1NNaUJQUHlaMHh2My1lb00zUHFiaWJpZ0FfMWhRcUNfSWVGaWZiTF9EaWMzdXV2MUNvVm1KN00yM2FsWTdLWU52aWV0UHA0QmF3SnVjSXJQdEotLUJYbnZWY2FCa0dUTVk?oc=5",
       "x": ""
     },
     {
@@ -109,6 +181,15 @@
       "x": ""
     },
     {
+      "r": "kr",
+      "d": "2026-12-23",
+      "c": "기술",
+      "t": "로봇개·누리호·알츠하이머…국민이 뽑은 과학기술 10대뉴스에(종합)",
+      "s": "매일경제 마켓",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aWS12YmJkbXc2V2RWRHlfV3Q2aGY2VjNLd2FQUWtFT29vWmhCYUhpYkV5c2NTb0NDREhXdHhacV8yWmMxYkZJcjFESjFBVVZaUVE?oc=5",
+      "x": ""
+    },
+    {
       "r": "gl",
       "d": "2026-12-23",
       "c": "시장",
@@ -178,6 +259,15 @@
       "t": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
       "s": "The Globe and Mail",
       "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMXJHWHRsUW9YQ2NXWnNBX2tTMGtMRmVBdTVEcS1LRndYNnJ0SVJHc0tSTU5UTVhFSTJyZV9BZmJnSWp4Q1JiSWJLZ2tCZHlWc2p4T19yU1RUZXJKUndfV0tVTFVsX0xEMGxwSWpzTFRkMk1obXBiYm8tdDk4ODl1blB3eHF5QTlfV2M0cEZTV2U3NmRYOXQ5dWNKTHBoTUVITkx5RDRjZ1VrdWIxM2FhYjU3NkFjMFE2Y2JzMC14eS1GZGFUNWxmd0hNR1VXSE1DX1hOMFVlRk11eTNKVkJLVUlwdGljSUs1V09va0FB?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-23",
+      "c": "경쟁",
+      "t": "Musk Says SpaceX Launches About 90% of “Total Earth Payload to Orbit.” Rocket Lab Is Fighting for the Rest",
+      "s": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3ZKS1RHTmVOQ19LOHFmQ1VZcldHZUU2c0c4amhfZ2RZQ0lISG1DaTZpQWZpcUxMLXE1clFkMVpjZE1mV3Z6M2FPRW9iSGFJMl9uMFdHS3lYVnlWNHRtWHpIeHZsOGNHTnViNGNTUlhtb0JoLUlPYlhDakJweHF6V1hVcGF5OXdGcHV3U0x3WFRwRzZEajdkWG1NOFRXWEN0YTRMTHdSQXBoeWlsMFBLay16X3dpY0M0TkxwVHlmdFdzR19remF3?oc=5",
       "x": ""
     },
     {
@@ -430,6 +520,15 @@
       "t": "Europe's Vega-C rocket launch postponed after Ariane 6 delay",
       "s": "Reuters",
       "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3R5a05JelNONFN3MjJwY0c5cUdnSzktRExVamxLTGRDMUFnVnJWTjJwUHdUNnZLdWs2SWVRUUVmYi1ReWR2VUdsT05DRFZaSnhSNzFxekRCanJpLXFlSXZSVVk1OFN5S3ZHWXJEbDd4cGFaaDUwQ0hoNHZhZm9QZUplWHdON05rTUh0QzFzeXFCU0FRWFg2QlBzVjhuVUl3WGt5NktR?oc=5",
+      "x": ""
+    },
+    {
+      "r": "gl",
+      "d": "2026-12-22",
+      "c": "시장",
+      "t": "Starlink Says Latest Satellite Launch Will Add Up to 24 Tbps of Network Capacity",
+      "s": "CircleID",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXU0LUp2MVliTlBFb09DZms4NXNHQlprVkFZZ3ZYY21mcTRTc1VsNlJ6NGMtTmd1MW9OUS1pUWJOZDBpWi1ud05lNC1IYXdvbWNXTHdUVWZucEJ6LW1tN3ZEb0VDOWpvRFJmdkNDV0VlMXVjaHF6SnJYX0t1SHdpV0JQQkg3LXExU21VVnNTRlIxOG1QV1poOWtlMDhSUUNhRU1RcUhTSVdTQms?oc=5",
       "x": ""
     },
     {
@@ -892,51 +991,6 @@
       "x": ""
     },
     {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "[과학스냅] 우주수송 콘퍼런스 개최…한화·현대로템 등 참가",
-      "s": "연합뉴스 한민족센터",
-      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ka2ppUkxLZExtYTg2N2FyazRsa3ozakFqN1UyMW1NckhiVG4tUW53NGs1eVpSdDZtSGs5OTZkM3VQT0pPZWtRUVQ3Skk2YlhMWGJjbHY4b3huY1F0cnZkeTZzQ1BaTXdJREFZenFVRmFxelAw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "기술",
-      "t": "누리호 넘어 재사용발사체로…韓에 우주수송 전문가 500명 모인다",
-      "s": "뉴시스",
-      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ySmI4MTJCQ1VEMFBTcE1wN1FlU3Vra09YUkFod1RzSnYzUHI2MEVYT0ZDUHM3eG1KelNnbF9MS2E1NktnbFFsMTU1ZERwYXcwVjVXbzMteWVIZzJ5TEFzcdIBeEFVX3lxTE1LWm94MWpGcXp1RzRhbHRoVHMtZjNCdkVGNEhDemdCQmVkOF9qMkpNWE14akp2SlI1cDg4bjcxdzU4WjBvZlJmelpUUWNTV3ZZRFk0cG1MYXlxLUlaeldYSnpaczcwUTFtWE9ET2dmWUh6Z1FORWNtbw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "누리호 넘어 민간 우주수송으로···첫 ‘우주수송’ 컨퍼런스 개막",
-      "s": "이뉴스투데이",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdVVKWFRack5tYnVITm9IWmtXSWpDa1JHWGQweEhqT1d2bHpvSlpOQXU5M0d5OGx0VTZWb3dqZ05pcmJ1RUsyZk1GQjUwYmtMUnUtZzVmNWNXMmRrWWE0eDlFMTEwTXk5SWpJQjBKbUzSAXRBVV95cUxORUtvVlBGTHBOSmNla1lsOHhWMVZ2WHJvRW83N2dHMU00UlNHX3NIaFp4SmFKVDhiRThlLTZKU2E3Q1JDR1hGR1JsVi1yMzVtS3k3SHhXWVNieDFHd2cyQ0xNWXhrQWQ1WC03aThnZFl4djFHcw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "美 인큐텔 투자·누리호 탑재…'K-딥테크' 5팀 본연구 돌입",
-      "s": "뉴스1",
-      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sOFJzTll6RnZETGZGV1BOT2dSNGdUMFBFV2R4ME9xcnhxeXZDUnBKWEppaUdTQ3piRkI3Y3ZxNVR0ODNJZHVKQkJRVWRsSlNZNVhmc2VzekJqSDhG?oc=5",
-      "x": ""
-    },
-    {
-      "r": "kr",
-      "d": "2026-12-16",
-      "c": "시장",
-      "t": "한국 우주수송 산업의 미래 모색…한·일·대만 전문가 500여 명 집결",
-      "s": "서울뉴스통신",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HSFViZXU3N0NmR2syMklPOXh0Wk1DT1BNS2k3a0dqQmZUZ0VBRkNxdnBjMGNHSTlaYVVaWnVna1o4Ulo5TTg0OUt1RmZ6S2UtbUhtd0xiNU5lb3dBSXlRTFA0NXdQSmJsLVRZdg?oc=5",
-      "x": ""
-    },
-    {
       "r": "gl",
       "d": "2026-12-16",
       "c": "시장",
@@ -1025,61 +1079,7 @@
       "s": "24/7 Wall St.",
       "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2RCY3dMbklsdE9sNUIyTUR0cWZHSVdTNnFDTGpUVXRheW9rQ25QQ2kyNjRzV2tmM2daRnI4NmJHTUpQVEkzckJLeGo0bkk2SEJLUE50SURVSGNjeWE2TGhDRjVUSEwwRmZsOVVjMzNCZV9hVkNQTGxkZndTaDdLTUkxQkx4aWdKYVFFUC1OVlNnc1hZWlR0UFRKM0hELS0zZjRncnFWT2xaenVq?oc=5",
       "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-15",
-      "c": "시장",
-      "t": "Industry And Governments Poised For Pivotal Year In Space",
-      "s": "Aviation Week",
-      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVTM1MkhjSl9QTWJsa3Rmd1gwV3VLenpRaVpSWlFYMmgzQW1mLWY1aVN3cy1PcUxfcGFMazQxYzFLZFVmcjBwNXQ4YnhsVmhrYjFoZElWWlplbjBjLWxvaUszcWtOZndWRVh6ckRySmFRMEJLUFB0cGFtWEZRdHZ1eVVqZ1p6cWlUWlJNWmNpMXplZ2F0YmNIT0FMNGNWNnBmeEl6dQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-14",
-      "c": "경쟁",
-      "t": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-      "s": "Spaceflight Now",
-      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-14",
-      "c": "경쟁",
-      "t": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
-      "s": "Space",
-      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGFuNlZ5RS1pbDZpeDdVeEpyVi1jN2RrdWxvbnp0VHQ3SWphSkczQktNcUFBTXBkck5tS3lEVnRiWTR5QXR6X1R3U2NqcS1qQ0xac2JjWWI2WENlQ0lFQmJoU1dPT25fWlhoWHdNeWRSVC1LUFRHa3BTeF9rNFYwMGI1eDlxM205Mlc2eHhsQjVac3Nrai1Yai1wTHVjaGxVZ0ZpNTltQlZsQnpVM3RGQ05FbnNHWm1Pa2wwRkFjdU8wSDFIQzF5b1VMV0NNMnFDWl9WdDhrY2dsdw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-14",
-      "c": "시장",
-      "t": "Falcon 9 Shift Could Leave Up to 100 Launches Short",
-      "s": "shattered.io",
-      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzkycnZFQmczWDBLcWVIODVvNmY5UFh1V0x3Q0hqOUQzcDV4T090SlVLSEtwS2VNUUcxMmFtMkxwUHBxd3UwMmNURmZpWlhOc1gxOE4yeVBkVXI2cGNNTnk3YzNnLVFRLTA0ZkstVzZSTEpxdkpuZ09sWm93V21VQmFQNzdNRkpSbkgtT0RQc1dwc1B1a3N4clA0aG41UEhB?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-13",
-      "c": "경쟁",
-      "t": "The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST SpaceMobile.",
-      "s": "The Globe and Mail",
-      "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNclo2RzZyNDdCbHBNQUxzOUlma1ZKVzVnR0Y4OEsxeTNwVHJwZDlBWUFmekNwWE5EVVBnX0N4QmotQ19RZjIzS3Btc2MwZUVaMmc1amRfQmdwcDNwTldDSGhtNGlPYWhPSnhfbGdYMjN1Z2VzT3c0VHloalhpU212MG1FVGtoTjhjTXZNM2ItUmlpbnVRa2c1RVVaUXlnSDM0T3Vrbktka1dTS0wwOHJxUFdCR3lZM2Q3QlRDNU1PVkxqTUQ2MmdHV1d6V2YxSGhLRUFid3E0R0p2eWJNdm1TUktfRnN5YjdnLWZOWlZSNm12dEE3d1AwaGVXRGp6UFpoLUpxQXFMWVBiTVNVczJZTUpjRFJUVkp5c3hqdw?oc=5",
-      "x": ""
-    },
-    {
-      "r": "gl",
-      "d": "2026-12-12",
-      "c": "시장",
-      "t": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate",
-      "s": "The Globe and Mail",
-      "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS1BBRDBGcU9JWHNSMmRBdExCZ1k0RFpWdVJJU1ZqYlJCdjVyci1IUUU3Y0ZLRDVFY3Y5R2lFTnRBMlM5VV9CZC1Fc1pEc1NMZXhCZENXQUZCel9DWHU5a1p5V0wzdE9xdU83TW52bEJKdTVUN0lXZVJnbzJnVktfX2p4SG1nVEhuTldFRjRoNnhqMUtUNHRockxwZ3VhQ0hEZWdaWDhhdnh2NkhuejRJczhCYm5VN0xZRWpOQmlEMkJqRmFjX0NFeFJGTzAtR2xzdG5ZRG1UelY2bUVGWXF1anNOZ1Zfb2gzX0R3NE5vdkcyS3FVZm1VeUVHZ3l6THYt?oc=5",
-      "x": ""
     }
   ],
-  "updatedAt": "2026-12-25T01:06:18.967Z"
+  "updatedAt": "2026-12-26T00:56:59.790Z"
 }
